@@ -48,7 +48,7 @@ One repository holding everything from my embedded systems master's work: the we
 The work is bare-metal C against the datasheet. Drivers are written at register level (GPIO, EXTI, RCC, UART, SPI, I2C, timers, CAN) and layered MCAL → ECUAL → APP, so the same structure carries from an 8-bit ATmega32 lab to an STM32F103 project.
 
 > [!NOTE]
-> These are course assignments and personal builds, not production firmware. Some folders contain generated build output (`Debug/`, `.elf`, `.o`, `.map`) because they were committed from the IDE as-is. The `README.md` next to each area explains what that area covers.
+> These are course assignments and personal builds, not production firmware. Some folders contain generated build output (`Debug/`, `.elf`, `.o`, `.map`) because they were committed from the IDE as-is. Each area is described in the table below, with the folder to open first.
 
 <br/>
 
@@ -58,10 +58,10 @@ The work is bare-metal C against the datasheet. Drivers are written at register 
 
 | Area | What is inside | Start here |
 |---|---|---|
-| `Assignment Details/` | Nine course units, from C libraries and startup code through interrupts, timers, I2C/SPI/UART and ARM | [Assignment Details](Assignment%20Details/README.md) |
-| `Master_CAN_BUS/` | bxCAN on two STM32 nodes, interrupt-driven and polling, plus CANoe captures | [Master_CAN_BUS](Master_CAN_BUS/README.md) |
-| `MY_Own_RTOS/` | The RTOS kernel as it was built in the course: `Final_RTOS_V0` and `Final_RTOS_V1` | [MY_Own_RTOS](MY_Own_RTOS/README.md) |
-| `Projects/` | The two term projects: a C management system and a pressure monitor, then a full MCAL/ECUAL firmware | [Projects](Projects/README.md) |
+| `Assignment Details/` | Nine course units, from C libraries and startup code through interrupts, timers, I2C/SPI/UART and ARM | `Assignment Details/` |
+| `Master_CAN_BUS/` | bxCAN on two STM32 nodes, interrupt-driven and polling, plus CANoe captures | `Master_CAN_BUS/bxCAN_IRQ/` |
+| `MY_Own_RTOS/` | The RTOS kernel as it was built in the course: `Final_RTOS_V0` and `Final_RTOS_V1` | `MY_Own_RTOS/Final_RTOS_V1/STM32/MY_RTOS/` |
+| `Projects/` | The two term projects: a C management system and a pressure monitor, then a full MCAL/ECUAL firmware | `Projects/Second_Term/Full_Project_2/` |
 | `Data/` | The datasheets the work was written against (ATmega32A, TM4C123, reference manuals) | `Data/` |
 
 ```mermaid
